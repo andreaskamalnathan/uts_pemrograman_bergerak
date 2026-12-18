@@ -1,6 +1,6 @@
 # StockFlow — Aplikasi Manajemen Inventaris Gudang (UTS Pemrograman Bergerak)
 
-Aplikasi Android berbasis **Java (XML Views)** untuk studi kasus **Manajemen Inventaris Gudang (StockFlow)** yang memenuhi seluruh ketentuan UTS Pemrograman Bergerak (IF702 - PJJ Informatika, Universitas Siber Asia).
+Aplikasi Android berbasis **Java (XML Views)** untuk studi kasus **Manajemen Inventaris Gudang (StockFlow)**.
 
 ## Fitur Utama
 
