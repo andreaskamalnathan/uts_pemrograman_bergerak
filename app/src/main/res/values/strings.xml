@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StockFlow</string>
+    <string name="app_subtitle">Manajemen Inventaris Gudang</string>
+    <string name="app_tagline">Kelola Stok Lebih Cepat &amp; Akurat</string>
+    <string name="loading_text">Memuat...</string>
+
+    <string name="login_subtitle">Silakan login untuk melanjutkan</string>
+    <string name="register_title">REGISTER</string>
+    <string name="register_subtitle">Buat akun baru untuk melanjutkan</string>
+
+    <string name="label_username">Username</string>
+    <string name="hint_username">Masukkan username</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">Masukkan password</string>
+    <string name="label_status">Status</string>
+
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_logout">Logout</string>
+
+    <string name="no_account_prefix">Belum punya akun? </string>
+    <string name="no_account_action">Buat disini</string>
+    <string name="has_account_prefix">Sudah punya akun? </string>
+    <string name="has_account_action">Masuk disini</string>
+
+    <string name="menu_stok">Stok</string>
+    <string name="menu_transaksi">Transaksi</string>
+    <string name="menu_profil">Profil</string>
+</resources>

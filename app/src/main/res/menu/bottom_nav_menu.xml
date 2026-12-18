@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_stok"
+        android:icon="@drawable/ic_nav_stok"
+        android:title="@string/menu_stok" />
+    <item
+        android:id="@+id/nav_transaksi"
+        android:icon="@drawable/ic_nav_transaksi"
+        android:title="@string/menu_transaksi" />
+    <item
+        android:id="@+id/nav_profil"
+        android:icon="@drawable/ic_nav_profil"
+        android:title="@string/menu_profil" />
+</menu>

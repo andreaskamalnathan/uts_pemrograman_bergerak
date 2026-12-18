@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1E3A5F</color>
+    <color name="primary_dark">#142842</color>
+    <color name="primary_light">#EBF1F8</color>
+    <color name="accent">#0D9488</color>
+    <color name="accent_light">#E6F7F5</color>
+
+    <color name="bg_screen">#F4F6F9</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="border_subtle">#E2E8F0</color>
+    <color name="border_input">#CBD5E1</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="badge_admin_bg">#DCFCE7</color>
+    <color name="badge_admin_text">#166534</color>
+    <color name="badge_user_bg">#FEF3C7</color>
+    <color name="badge_user_text">#92400E</color>
+
+    <color name="status_in_bg">#DCFCE7</color>
+    <color name="status_in_text">#15803D</color>
+    <color name="status_out_bg">#FEE2E2</color>
+    <color name="status_out_text">#B91C1C</color>
+
+    <color name="danger">#DC2626</color>
+    <color name="danger_light">#FEF2F2</color>
+</resources>
